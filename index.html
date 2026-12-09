@@ -7,8 +7,12 @@
 <meta name="robots" content="noindex">
 <title>DBW Contracting Ltd | Commercial flooring specialists and multi-trade contractors</title>
 <meta name="description" content="DBW Contracting Ltd: commercial flooring specialists and multi-trade contractors with over 20 years' experience. Emergency repairs, planned maintenance and full installations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 116'%3E%3Cpath fill='%23b7873d' d='M47.7 0 0 47.7v17L47.7 17zM52.3 0 100 47.7v17L52.3 17z'/%3E%3Cpath fill='%2317212d' d='M47.7 25.5 0 73.2v17l47.7-47.7zM52.3 25.5 100 73.2v17L52.3 42.5zM47.7 51 0 98.7v17L47.7 68zM52.3 51 100 98.7v17L52.3 68z'/%3E%3C/svg%3E">
 <style>
-:root{--ink:#0d1b2a;--paper:#fff;--mist:#eef1f4;--grey:#52606d;--accent:#ffb400;--line:#d5dbe1}
+:root{--ink:#17212d;--paper:#fff;--mist:#f1f2f3;--grey:#555e69;--accent:#b7873d;--gold:#b7873d;--line:#d9dce0}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
@@ -16,7 +20,10 @@ a{color:inherit}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:70px}
-.logo{font-weight:800;font-size:1.25rem;text-decoration:none;border-left:8px solid var(--accent);padding-left:10px}
+.logo{display:block;color:var(--ink);line-height:0}
+.logo svg{height:50px;width:181px}
+.flogo{display:block;color:#fff;line-height:0;margin-bottom:18px}
+.flogo svg{height:62px;width:225px}
 nav{display:flex;gap:28px;align-items:center}
 nav a{text-decoration:none;font-weight:600}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
@@ -29,8 +36,9 @@ h1{font-size:clamp(2.4rem,6.5vw,4.6rem);line-height:1.05;letter-spacing:-.02em;m
 h1 span{color:var(--accent)}
 .hero p{max-width:56ch;font-size:1.15rem;margin:24px 0 32px;color:#d6dee6}
 .actions{display:flex;gap:14px;flex-wrap:wrap}
-.strip{background:var(--accent);font-weight:700}
-.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;padding-bottom:16px}
+.strip{background:var(--accent);color:var(--ink);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem}
+.strip i{display:inline-block;width:7px;height:7px;background:var(--ink);align-self:center}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;padding-top:16px;padding-bottom:16px}
 section{padding:80px 0}
 h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:14px}
 .lead{color:var(--grey);max-width:62ch;margin-bottom:40px}
@@ -62,15 +70,27 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
  nav.open{display:flex}
  .grid,.contact,.about,.sectors,.rows li{grid-template-columns:1fr}
  .rows li{gap:4px}
+ .strip{font-size:.68rem;letter-spacing:.08em}
+ .strip .wrap{gap:6px 12px;flex-wrap:nowrap;padding-left:12px;padding-right:12px}
+ .strip i{width:5px;height:5px}
  .hero{padding:70px 0}
  section{padding:56px 0}
 }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="dbw" viewBox="-3 -5 450 124">
+<g transform="scale(1)">
+<path fill="var(--gold)" d="M47.7 0 0 47.7v17L47.7 17zM52.3 0 100 47.7v17L52.3 17z"/>
+<path fill="currentColor" d="M47.7 25.5 0 73.2v17l47.7-47.7zM52.3 25.5 100 73.2v17L52.3 42.5zM47.7 51 0 98.7v17L47.7 68zM52.3 51 100 98.7v17L52.3 68z"/>
+</g>
+<text x="160" y="75" fill="currentColor" font-family="Archivo,'Arial Black',system-ui,sans-serif" font-weight="800" font-size="107" style="font-stretch:125%" textLength="284" lengthAdjust="spacingAndGlyphs">DBW</text>
+<text x="160" y="116" fill="currentColor" font-family="Archivo,Arial,system-ui,sans-serif" font-weight="600" font-size="20" style="font-stretch:125%" textLength="284" lengthAdjust="spacing">CONTRACTING</text>
+</symbol></defs></svg>
 <header>
  <div class="wrap">
-  <a class="logo co" href="#">DBW Contracting Ltd</a>
+  <a class="logo" href="#" aria-label="DBW Contracting Ltd, home"><svg viewBox="0 0 450 124" role="img" aria-hidden="true"><use href="#dbw"/></svg></a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
    <a href="#services">Services</a>
@@ -93,7 +113,7 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
   </div>
  </div>
 </div>
-<div class="strip"><div class="wrap"><span>Emergency call-outs</span><span>Reactive maintenance</span><span>Planned works</span><span>Full installations</span></div></div>
+<div class="strip"><div class="wrap"><span>Flooring specialists</span><i></i><span>Multi trade</span><i></i><span>One team</span></div></div>
 
 <section id="about">
  <div class="wrap about">
@@ -174,7 +194,7 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
 </section>
 </main>
 
-<footer><div class="wrap">© <span id="year"></span> <span class="co">DBW Contracting Ltd</span>. All rights reserved.</div></footer>
+<footer><div class="wrap"><a class="flogo" href="#" aria-label="DBW Contracting Ltd, back to top"><svg viewBox="0 0 450 124" aria-hidden="true"><use href="#dbw"/></svg></a>© <span id="year"></span> <span class="co">DBW Contracting Ltd</span>. All rights reserved.</div></footer>
 
 <script>
 // ===== EDIT THESE THREE LINES =====
