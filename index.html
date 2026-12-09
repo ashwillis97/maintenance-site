@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Remove the next line when the site is ready to appear on Google -->
 <meta name="robots" content="noindex">
-<title>Company Name | Building maintenance services</title>
-<meta name="description" content="Mechanical, electrical and building fabric maintenance for commercial properties.">
+<title>DBW Contracting Ltd | Commercial flooring specialists and multi-trade contractors</title>
+<meta name="description" content="DBW Contracting Ltd: commercial flooring specialists and multi-trade contractors with over 20 years' experience. Emergency repairs, planned maintenance and full installations.">
 <style>
 :root{--ink:#0d1b2a;--paper:#fff;--mist:#eef1f4;--grey:#52606d;--accent:#ffb400;--line:#d5dbe1}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -24,15 +24,16 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .btn{display:inline-block;background:var(--accent);color:var(--ink);padding:13px 24px;font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--accent);cursor:pointer}
 .btn.ghost{background:none;color:#fff;border-color:#fff}
 .hero{background:var(--ink) repeating-linear-gradient(115deg,transparent 0 90px,rgba(255,255,255,.035) 90px 92px);color:#fff;padding:110px 0 100px}
-h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;letter-spacing:-.02em;max-width:14ch}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.9rem;margin-bottom:14px}
+h1{font-size:clamp(2.4rem,6.5vw,4.6rem);line-height:1.05;letter-spacing:-.02em;max-width:16ch}
 h1 span{color:var(--accent)}
-.hero p{max-width:52ch;font-size:1.15rem;margin:24px 0 32px;color:#d6dee6}
+.hero p{max-width:56ch;font-size:1.15rem;margin:24px 0 32px;color:#d6dee6}
 .actions{display:flex;gap:14px;flex-wrap:wrap}
 .strip{background:var(--accent);font-weight:700}
 .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:16px;padding-bottom:16px}
 section{padding:80px 0}
 h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:14px}
-.lead{color:var(--grey);max-width:60ch;margin-bottom:40px}
+.lead{color:var(--grey);max-width:62ch;margin-bottom:40px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 28px}
 .item{border-top:4px solid var(--ink);padding-top:18px}
 .item h3{font-size:1.25rem;margin-bottom:6px}
@@ -41,13 +42,15 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.01em;mar
 .dark{background:var(--ink);color:#fff}
 .dark .lead,.dark .item p{color:#c3ced9}
 .dark .item{border-color:var(--accent)}
-.four{grid-template-columns:repeat(4,1fr)}
 .rows{list-style:none;border-top:1px solid var(--line)}
 .rows li{display:grid;grid-template-columns:1fr 2fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
-.rows strong{font-size:1.4rem}
-details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{font-weight:700;cursor:pointer}
-details p{margin-top:8px;color:var(--grey);max-width:70ch}
+.rows strong{font-size:1.3rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about p+p{margin-top:14px}
+.stat{font-size:clamp(4rem,10vw,7rem);font-weight:800;line-height:1;color:var(--accent);background:var(--ink);padding:36px}
+.stat small{display:block;font-size:1.1rem;font-weight:600;color:#fff;margin-top:10px}
+.sectors{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px;border-top:1px solid var(--line)}
+.sectors li{padding:16px 0;border-bottom:1px solid var(--line);font-weight:600}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
 form{display:grid;gap:14px}
 label{font-weight:600;display:grid;gap:4px}
@@ -57,7 +60,7 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
  #menu{display:block}
  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;align-items:flex-start;gap:16px;padding:20px;border-bottom:1px solid var(--line)}
  nav.open{display:flex}
- .grid,.four,.contact,.rows li{grid-template-columns:1fr}
+ .grid,.contact,.about,.sectors,.rows li{grid-template-columns:1fr}
  .rows li{gap:4px}
  .hero{padding:70px 0}
  section{padding:56px 0}
@@ -67,13 +70,12 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
 <body>
 <header>
  <div class="wrap">
-  <a class="logo co" href="#">Company Name</a>
+  <a class="logo co" href="#">DBW Contracting Ltd</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav">
    <a href="#services">Services</a>
-   <a href="#approach">How we work</a>
-   <a href="#sectors">Sectors</a>
-   <a href="#faq">FAQs</a>
+   <a href="#sectors">Who we work with</a>
+   <a href="#why">Why DBW</a>
    <a class="btn" href="#contact">Contact us</a>
   </nav>
  </div>
@@ -82,64 +84,73 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
 <main>
 <div class="hero">
  <div class="wrap">
-  <h1>Buildings that <span>keep working.</span></h1>
-  <p>Mechanical, electrical and fabric maintenance for commercial properties, from planned visits to urgent repairs.</p>
+  <div class="kicker">Commercial flooring specialists and multi-trade contractors</div>
+  <h1>Flooring done right. <span>No job too small or too large.</span></h1>
+  <p>Over 20 years' experience delivering everything from emergency call-outs and reactive repairs to large-scale commercial flooring installations and refurbishments.</p>
   <div class="actions">
    <a class="btn" href="#contact">Request a quote</a>
-   <a class="btn ghost" href="#services">See our services</a>
+   <a class="btn ghost" href="#services">See what we do</a>
   </div>
  </div>
 </div>
-<div class="strip"><div class="wrap"><span>Planned maintenance</span><span>Reactive repairs</span><span>Small works</span><span>Projects</span></div></div>
+<div class="strip"><div class="wrap"><span>Emergency call-outs</span><span>Reactive maintenance</span><span>Planned works</span><span>Full installations</span></div></div>
 
-<section id="services">
+<section id="about">
+ <div class="wrap about">
+  <div>
+   <h2>A reliable contracting partner</h2>
+   <p>DBW Contracting Ltd is a multi-skilled contracting company specialising in all aspects of commercial flooring.</p>
+   <p>We provide a reliable, professional service to businesses and organisations across a wide range of commercial sectors, from small reactive maintenance jobs to large-scale installation and refurbishment projects.</p>
+   <p>We pride ourselves on practical solutions, high standards of workmanship and a service our customers can rely on.</p>
+  </div>
+  <div class="stat">20+<small>years of industry experience</small></div>
+ </div>
+</section>
+
+<section id="services" class="mist">
  <div class="wrap">
   <h2>What we do</h2>
-  <p class="lead">One point of contact for the systems and fabric of your building.</p>
+  <p class="lead">Whether a floor is unsafe, damaged or simply worn out, we have the skills and flexibility to get the job done.</p>
   <div class="grid">
-   <div class="item"><h3>Mechanical</h3><p>Heating, hot water, pumps, pipework and plant room maintenance.</p></div>
-   <div class="item"><h3>Electrical</h3><p>Installation, testing, inspection, lighting and remedial works.</p></div>
-   <div class="item"><h3>Air conditioning and ventilation</h3><p>Servicing and repair of cooling, ventilation and air handling systems.</p></div>
-   <div class="item"><h3>Water hygiene</h3><p>Monitoring, sampling and Legionella control measures.</p></div>
-   <div class="item"><h3>Building fabric</h3><p>Roofing, doors, decoration, joinery and general repairs.</p></div>
-   <div class="item"><h3>Projects</h3><p>Upgrades, replacements and fit-out work, planned around your day.</p></div>
+   <div class="item"><h3>Making areas safe</h3><p>Fast action to make unsafe or damaged flooring safe so your premises can keep running.</p></div>
+   <div class="item"><h3>Essential repairs</h3><p>Practical repairs that put damaged flooring back into good order.</p></div>
+   <div class="item"><h3>Flooring replacement</h3><p>Replacing existing commercial flooring with a solution that suits how the space is used.</p></div>
+   <div class="item"><h3>Complete flooring projects</h3><p>Managing a commercial flooring project from start to finish, large or small.</p></div>
+   <div class="item"><h3>Reactive and emergency</h3><p>Urgent call-outs and reactive maintenance when something can't wait.</p></div>
+   <div class="item"><h3>Planned and ongoing works</h3><p>Ongoing maintenance and larger planned projects, scheduled to suit you.</p></div>
   </div>
  </div>
 </section>
 
-<section id="approach" class="dark">
+<section id="sectors">
  <div class="wrap">
-  <h2>How we work</h2>
-  <p class="lead">The same four steps on every job, large or small.</p>
-  <div class="grid four">
-   <div class="item"><h3>1. Listen</h3><p>We learn your site, your equipment and your priorities.</p></div>
-   <div class="item"><h3>2. Plan</h3><p>We agree a schedule that keeps disruption low.</p></div>
-   <div class="item"><h3>3. Deliver</h3><p>We carry out the work safely and tidy up afterwards.</p></div>
-   <div class="item"><h3>4. Report</h3><p>You get a clear record of what was done and what comes next.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="sectors" class="mist">
- <div class="wrap">
-  <h2>Who we work for</h2>
-  <p class="lead">Every building is used differently, so the plan should fit it.</p>
-  <ul class="rows">
-   <li><strong>Offices</strong><span>Comfortable, safe workplaces with work arranged around staff.</span></li>
-   <li><strong>Retail</strong><span>Quick fixes that help stores stay open.</span></li>
-   <li><strong>Education</strong><span>Maintenance timed around term dates and the school day.</span></li>
-   <li><strong>Healthcare</strong><span>Careful work in places where reliability matters.</span></li>
-   <li><strong>Industrial</strong><span>Support for warehouses, workshops and production sites.</span></li>
+  <h2>Who we work with</h2>
+  <p class="lead">We undertake work in virtually all types of commercial premises, including:</p>
+  <ul class="sectors">
+   <li>Retail shops and shopping centres</li>
+   <li>Warehouses and distribution facilities</li>
+   <li>Offices and commercial buildings</li>
+   <li>Hospitals and healthcare facilities</li>
+   <li>Care homes and assisted living facilities</li>
+   <li>Schools, colleges and educational establishments</li>
+   <li>Fire stations and emergency service facilities</li>
+   <li>Industrial and manufacturing premises</li>
   </ul>
  </div>
 </section>
 
-<section id="faq">
+<section id="why" class="dark">
  <div class="wrap">
-  <h2>Common questions</h2>
-  <details><summary>What is planned maintenance?</summary><p>Regular scheduled checks and servicing that aim to catch faults before they cause a breakdown.</p></details>
-  <details><summary>Can you help with a one-off repair?</summary><p>Yes. Send us the details and we will tell you how we can help.</p></details>
-  <details><summary>How do I get a quote?</summary><p>Use the form below with your location and a short description of the work.</p></details>
+  <h2>Why choose DBW Contracting Ltd?</h2>
+  <p class="lead">Experience, flexibility and a commitment to getting it right.</p>
+  <div class="grid">
+   <div class="item"><h3>Over 20 years' experience</h3><p>Extensive practical knowledge across commercial contracting and flooring.</p></div>
+   <div class="item"><h3>Multi-skilled workforce</h3><p>A versatile team capable of a wide range of commercial works.</p></div>
+   <div class="item"><h3>Specialist flooring expertise</h3><p>All aspects of commercial flooring, from repairs to complete installations.</p></div>
+   <div class="item"><h3>Reactive and planned works</h3><p>Flexible solutions for urgent call-outs, ongoing maintenance and larger projects.</p></div>
+   <div class="item"><h3>Trusted by high-end clients</h3><p>Experience working with prestigious customers, backed by excellent reviews and a strong reputation.</p></div>
+   <div class="item"><h3>Quality and reliability</h3><p>Professional workmanship, dependable service and customer satisfaction.</p></div>
+  </div>
  </div>
 </section>
 
@@ -147,12 +158,13 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
  <div class="wrap contact">
   <div>
    <h2>Tell us what needs doing</h2>
-   <p class="lead">Send a few details and we will get back to you.</p>
+   <p class="lead">From emergency flooring repairs to major commercial projects, send us a few details and we will get back to you.</p>
    <p><strong>Phone:</strong> <span id="phone">To be confirmed</span><br><strong>Email:</strong> <span id="email">To be confirmed</span></p>
   </div>
   <form id="form">
    <label>Your name<input name="name" required autocomplete="name"></label>
    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+   <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
    <label>Site town or postcode<input name="location"></label>
    <label>What do you need?<textarea name="message" rows="5" required></textarea></label>
    <button class="btn" type="submit">Send enquiry</button>
@@ -162,17 +174,16 @@ footer{background:var(--ink);color:#c3ced9;padding:36px 0;font-size:.9rem}
 </section>
 </main>
 
-<footer><div class="wrap">© <span id="year"></span> <span class="co">Company Name</span></div></footer>
+<footer><div class="wrap">© <span id="year"></span> <span class="co">DBW Contracting Ltd</span>. All rights reserved.</div></footer>
 
 <script>
 // ===== EDIT THESE THREE LINES =====
-const COMPANY = "Company Name";
+const COMPANY = "DBW Contracting Ltd";
 const PHONE   = "";
 const EMAIL   = "";
 // ==================================
 
 document.querySelectorAll(".co").forEach(e => e.textContent = COMPANY);
-document.title = COMPANY + " | Building maintenance services";
 document.getElementById("year").textContent = new Date().getFullYear();
 if (PHONE) document.getElementById("phone").textContent = PHONE;
 if (EMAIL) document.getElementById("email").textContent = EMAIL;
@@ -185,7 +196,7 @@ document.getElementById("form").onsubmit = e => {
   e.preventDefault();
   if (!EMAIL) { document.getElementById("status").textContent = "The enquiry form isn't switched on yet."; return; }
   const d = new FormData(e.target);
-  const body = `Name: ${d.get("name")}\nEmail: ${d.get("email")}\nLocation: ${d.get("location")}\n\n${d.get("message")}`;
+  const body = `Name: ${d.get("name")}\nEmail: ${d.get("email")}\nPhone: ${d.get("phone")}\nLocation: ${d.get("location")}\n\n${d.get("message")}`;
   location.href = `mailto:${EMAIL}?subject=${encodeURIComponent("Website enquiry")}&body=${encodeURIComponent(body)}`;
   document.getElementById("status").textContent = "Your email app should open. Press send there to finish.";
 };
