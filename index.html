@@ -105,6 +105,42 @@ footer .wrap{padding-top:44px;padding-bottom:40px}
  section{padding:56px 0}
  .topbar span{display:none}
 }
+
+/* ===== PLACEHOLDERS: replace with real photos, logos and quotes ===== */
+.ph{background:repeating-linear-gradient(135deg,#e4e7ea 0 14px,#edeff1 14px 28px);color:var(--grey);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;padding:12px}
+.slides{position:relative;background:var(--ink)}
+.slides .ph{height:clamp(220px,38vw,460px);font-size:1rem}
+.slides .arr{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:56px;background:var(--ink);color:#fff;border:0;font-size:1.6rem;font-weight:800;cursor:default}
+.slides .prev{left:0}.slides .next{right:0}
+.slides .dots{position:absolute;left:0;right:0;bottom:14px;display:flex;gap:8px;justify-content:center}
+.slides .dots i{width:12px;height:12px;background:#fff;opacity:.6}.slides .dots i:first-child{background:var(--gold);opacity:1}
+.brands{padding:34px 0;border-bottom:1px solid var(--line)}
+.brands .row{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.brands .ph{height:64px;font-size:.7rem}
+.brands p{font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--grey);margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.card{background:#fff;border-bottom:6px solid var(--ink)}
+.card .ph{height:190px}
+.card .body{padding:20px 22px 24px}
+.card .body hr{border:0;border-top:3px solid var(--gold);width:48px;margin:10px 0 12px}
+.card p{color:var(--grey)}
+.card a{display:inline-block;margin-top:14px;font-weight:800;text-transform:uppercase;font-size:.85rem;letter-spacing:.05em;text-decoration:none;border-bottom:3px solid var(--gold)}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.steps li{counter-increment:s;border-top:6px solid var(--gold);padding-top:16px}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--head);font-weight:800;font-size:2.4rem;line-height:1;color:var(--gold);margin-bottom:10px}
+.steps b{display:block;text-transform:uppercase;margin-bottom:6px}
+.steps span{color:#c3ced9;font-size:.95rem}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.quote{border-left:6px solid var(--gold);padding:6px 0 6px 22px}
+.quote p{font-size:1.05rem;font-weight:600;margin-bottom:12px}
+.quote small{color:var(--grey);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.areas{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px 24px;margin:20px 0}
+.areas li{padding:8px 0;border-bottom:1px solid var(--line);font-weight:700}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{font-weight:800;cursor:pointer;font-size:1.05rem}
+details p{margin-top:10px;color:var(--grey);max-width:70ch}
+@media(max-width:820px){.brands .row{grid-template-columns:repeat(3,1fr)}.cards,.quotes{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.areas{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -142,6 +178,15 @@ footer .wrap{padding-top:44px;padding-bottom:40px}
  </div>
 </div>
 <div class="tape" aria-hidden="true"></div>
+<!-- PLACEHOLDER: hero photo slideshow. Replace with real project photos. -->
+<div class="slides" aria-label="Project photos (placeholder)">
+ <div class="ph">Placeholder: project photo slideshow</div>
+ <button class="arr prev" aria-hidden="true" tabindex="-1">&#8249;</button><button class="arr next" aria-hidden="true" tabindex="-1">&#8250;</button>
+ <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<!-- PLACEHOLDER: supplier / manufacturer logos. Replace with brands DBW works with. -->
+<div class="brands"><div class="wrap"><p>Products and manufacturers we work with</p>
+ <div class="row"><div class="ph">Logo</div><div class="ph">Logo</div><div class="ph">Logo</div><div class="ph">Logo</div><div class="ph">Logo</div><div class="ph">Logo</div></div></div></div>
 
 <section id="about">
  <div class="wrap intro">
@@ -158,13 +203,14 @@ footer .wrap{padding-top:44px;padding-bottom:40px}
  <div class="wrap">
   <h2>What we do</h2>
   <p class="lead">Whether a floor is unsafe, damaged or simply worn out, we have the skills and flexibility to get the job done.</p>
-  <div class="grid">
-   <div class="item"><h3>Making areas safe</h3><p>Fast action to make unsafe or damaged flooring safe so your premises can keep running.</p></div>
-   <div class="item"><h3>Essential repairs</h3><p>Practical repairs that put damaged flooring back into good order.</p></div>
-   <div class="item"><h3>Flooring replacement</h3><p>Replacing existing commercial flooring with a solution that suits how the space is used.</p></div>
-   <div class="item"><h3>Complete flooring projects</h3><p>Managing a commercial flooring project from start to finish, large or small.</p></div>
-   <div class="item"><h3>Reactive and emergency</h3><p>24/7 call-outs and reactive maintenance when something can't wait.</p></div>
-   <div class="item"><h3>Planned and ongoing works</h3><p>Ongoing maintenance and larger planned projects, scheduled to suit you.</p></div>
+  <!-- PLACEHOLDER: service photos. Replace each grey box with a real image. -->
+  <div class="cards">
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Making areas safe</h3><hr><p>Fast action to make unsafe or damaged flooring safe so your premises can keep running.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Essential repairs</h3><hr><p>Practical repairs that put damaged flooring back into good order.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Flooring replacement</h3><hr><p>Replacing existing commercial flooring with a solution that suits how the space is used.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Complete flooring projects</h3><hr><p>Managing a commercial flooring project from start to finish, large or small.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Reactive and emergency</h3><hr><p>24/7 call-outs and reactive maintenance when something can't wait.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Planned and ongoing works</h3><hr><p>Ongoing maintenance and larger planned projects, scheduled to suit you.</p><a href="#contact">Find out more</a></div></div>
   </div>
   <h3 style="margin:56px 0 18px;font-size:1.3rem">Flooring we install, repair and replace</h3>
   <ul class="sectors">
@@ -207,6 +253,50 @@ footer .wrap{padding-top:44px;padding-bottom:40px}
    <div class="item"><h3>Trusted by high-end clients</h3><p>Experience working with prestigious customers, backed by excellent reviews and a strong reputation.</p></div>
    <div class="item"><h3>Quality and reliability</h3><p>Professional workmanship, dependable service and customer satisfaction.</p></div>
   </div>
+ </div>
+</section>
+
+<section id="process" class="dark">
+ <div class="wrap">
+  <h2>Our simple 5-step process</h2>
+  <p class="lead">Placeholder steps: please confirm with DBW how they actually work.</p>
+  <ol class="steps">
+   <li><b>Enquiry</b><span>Tell us what needs doing, by phone or through the form.</span></li>
+   <li><b>Site visit</b><span>We assess the floor, the access and the working hours.</span></li>
+   <li><b>Quotation</b><span>A clear written quote and programme of works.</span></li>
+   <li><b>Installation</b><span>Our team carries out the work to the agreed plan.</span></li>
+   <li><b>Handover</b><span>Final checks, a tidy site and aftercare advice.</span></li>
+  </ol>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <h2>What our clients say</h2>
+  <p class="lead">Placeholder quotes: replace with real testimonials from DBW's customers.</p>
+  <div class="quotes">
+   <div class="quote"><p>“Placeholder testimonial. A real customer quote will go here.”</p><small>Name, job title, company</small></div>
+   <div class="quote"><p>“Placeholder testimonial. A real customer quote will go here.”</p><small>Name, job title, company</small></div>
+   <div class="quote"><p>“Placeholder testimonial. A real customer quote will go here.”</p><small>Name, job title, company</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="areas" class="mist">
+ <div class="wrap">
+  <h2>Areas we cover</h2>
+  <p class="lead">Based in the West Midlands and working UK-wide. Placeholder list: confirm key areas with DBW.</p>
+  <ul class="areas"><li>Birmingham</li><li>Solihull</li><li>Coventry</li><li>Warwickshire</li><li>Worcestershire</li><li>Leicestershire</li><li>Staffordshire</li><li>Nottinghamshire</li></ul>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <h2>Questions we get asked</h2>
+  <p class="lead">Placeholder answers: confirm with DBW.</p>
+  <details><summary>Do you offer emergency call-outs?</summary><p>Yes. We cover 24/7 call-outs and reactive maintenance across the UK.</p></details>
+  <details><summary>Can you work around our opening hours?</summary><p>Placeholder: out-of-hours and phased working to be confirmed.</p></details>
+  <details><summary>Do you provide free quotations?</summary><p>Placeholder: quotation process to be confirmed.</p></details>
  </div>
 </section>
 
