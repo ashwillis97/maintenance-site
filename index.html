@@ -61,6 +61,8 @@ h3{font-size:1.1rem;font-stretch:104%;margin-bottom:8px;line-height:1.2}
 .tape{height:24px;background:var(--gold) var(--chev-gold) repeat-x 0 0}
 
 section{padding:84px 0}
+.lead.wide{max-width:none}
+.reviews-ph{height:220px}
 .lead{color:var(--grey);max-width:62ch;margin-bottom:44px;font-size:1.05rem}
 .intro{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:start}
 .intro p{font-size:1.1rem}
@@ -76,7 +78,7 @@ section{padding:84px 0}
 .sectors{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;border-top:4px solid var(--ink)}
 .sectors li{padding:18px 0 18px 38px;border-bottom:1px solid var(--line);font-weight:700;font-size:1.05rem;position:relative}
 .sectors li::before{content:"";position:absolute;left:0;top:50%;width:22px;height:25px;transform:translateY(-50%);
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 116'%3E%3Cpath fill='%23b7873d' d='M47.7 0 0 47.7v17L47.7 17zM52.3 0 100 47.7v17L52.3 17z'/%3E%3Cpath fill='%2317212d' d='M47.7 40 0 87.7v17L47.7 57zM52.3 40 100 87.7v17L52.3 57z'/%3E%3C/svg%3E") no-repeat center/contain}
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 116'%3E%3Cpath fill='%23b7873d' d='M47.7 0 0 47.7v17L47.7 17zM52.3 0 100 47.7v17L52.3 17z'/%3E%3Cpath fill='%2317212d' d='M47.7 25.5 0 73.2v17l47.7-47.7zM52.3 25.5 100 73.2v17L52.3 42.5zM47.7 51 0 98.7v17L47.7 68zM52.3 51 100 98.7v17L52.3 68z'/%3E%3C/svg%3E") no-repeat center/contain}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:56px}
 form{display:grid;gap:14px}
 label{font-weight:700;display:grid;gap:4px}
@@ -119,12 +121,12 @@ footer .wrap{padding-top:44px;padding-bottom:40px}
 .brands .ph{height:64px;font-size:.7rem}
 .brands p{font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--grey);margin-bottom:14px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
-.card{background:#fff;border-bottom:6px solid var(--ink)}
+.card{background:#fff}
 .card .ph{height:190px}
 .card .body{padding:20px 22px 24px}
-.card .body hr{border:0;border-top:3px solid var(--gold);width:48px;margin:10px 0 12px}
 .card p{color:var(--grey)}
-.card a{display:inline-block;margin-top:14px;font-weight:800;text-transform:uppercase;font-size:.85rem;letter-spacing:.05em;text-decoration:none;border-bottom:3px solid var(--gold)}
+.card a{display:inline-block;margin-top:14px;font-weight:800;text-transform:uppercase;font-size:.85rem;letter-spacing:.05em;text-decoration:none}
+.card a:hover{text-decoration:underline;text-underline-offset:4px}
 .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
 .steps li{counter-increment:s;border-top:6px solid var(--gold);padding-top:16px}
 .steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--head);font-weight:800;font-size:2.4rem;line-height:1;color:var(--gold);margin-bottom:10px}
@@ -202,15 +204,15 @@ details p{margin-top:10px;color:var(--grey);max-width:70ch}
 <section id="services" class="mist">
  <div class="wrap">
   <h2>What we do</h2>
-  <p class="lead">Whether a floor is unsafe, damaged or simply worn out, we have the skills and flexibility to get the job done.</p>
+  <p class="lead wide">Whether a floor is unsafe, damaged or simply worn out, we have the skills and flexibility to get the job done.</p>
   <!-- PLACEHOLDER: service photos. Replace each grey box with a real image. -->
   <div class="cards">
-   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Making areas safe</h3><hr><p>Fast action to make unsafe or damaged flooring safe so your premises can keep running.</p><a href="#contact">Find out more</a></div></div>
-   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Essential repairs</h3><hr><p>Practical repairs that put damaged flooring back into good order.</p><a href="#contact">Find out more</a></div></div>
-   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Flooring replacement</h3><hr><p>Replacing existing commercial flooring with a solution that suits how the space is used.</p><a href="#contact">Find out more</a></div></div>
-   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Complete flooring projects</h3><hr><p>Managing a commercial flooring project from start to finish, large or small.</p><a href="#contact">Find out more</a></div></div>
-   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Reactive and emergency</h3><hr><p>24/7 call-outs and reactive maintenance when something can't wait.</p><a href="#contact">Find out more</a></div></div>
-   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Planned and ongoing works</h3><hr><p>Ongoing maintenance and larger planned projects, scheduled to suit you.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Making areas safe</h3><p>Fast action to make unsafe or damaged flooring safe so your premises can keep running.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Essential repairs</h3><p>Practical repairs that put damaged flooring back into good order.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Flooring replacement</h3><p>Replacing existing commercial flooring with a solution that suits how the space is used.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Complete flooring projects</h3><p>Managing a commercial flooring project from start to finish, large or small.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Reactive and emergency</h3><p>24/7 call-outs and reactive maintenance when something can't wait.</p><a href="#contact">Find out more</a></div></div>
+   <div class="card"><div class="ph">Placeholder: photo</div><div class="body"><h3>Planned and ongoing works</h3><p>Ongoing maintenance and larger planned projects, scheduled to suit you.</p><a href="#contact">Find out more</a></div></div>
   </div>
   <h3 style="margin:56px 0 18px;font-size:1.3rem">Flooring we install, repair and replace</h3>
   <ul class="sectors">
@@ -256,37 +258,11 @@ details p{margin-top:10px;color:var(--grey);max-width:70ch}
  </div>
 </section>
 
-<section id="process" class="dark">
- <div class="wrap">
-  <h2>Our simple 5-step process</h2>
-  <p class="lead">Placeholder steps: please confirm with DBW how they actually work.</p>
-  <ol class="steps">
-   <li><b>Enquiry</b><span>Tell us what needs doing, by phone or through the form.</span></li>
-   <li><b>Site visit</b><span>We assess the floor, the access and the working hours.</span></li>
-   <li><b>Quotation</b><span>A clear written quote and programme of works.</span></li>
-   <li><b>Installation</b><span>Our team carries out the work to the agreed plan.</span></li>
-   <li><b>Handover</b><span>Final checks, a tidy site and aftercare advice.</span></li>
-  </ol>
- </div>
-</section>
-
 <section id="reviews">
  <div class="wrap">
   <h2>What our clients say</h2>
-  <p class="lead">Placeholder quotes: replace with real testimonials from DBW's customers.</p>
-  <div class="quotes">
-   <div class="quote"><p>“Placeholder testimonial. A real customer quote will go here.”</p><small>Name, job title, company</small></div>
-   <div class="quote"><p>“Placeholder testimonial. A real customer quote will go here.”</p><small>Name, job title, company</small></div>
-   <div class="quote"><p>“Placeholder testimonial. A real customer quote will go here.”</p><small>Name, job title, company</small></div>
-  </div>
- </div>
-</section>
-
-<section id="areas" class="mist">
- <div class="wrap">
-  <h2>Areas we cover</h2>
-  <p class="lead">Based in the West Midlands and working UK-wide. Placeholder list: confirm key areas with DBW.</p>
-  <ul class="areas"><li>Birmingham</li><li>Solihull</li><li>Coventry</li><li>Warwickshire</li><li>Worcestershire</li><li>Leicestershire</li><li>Staffordshire</li><li>Nottinghamshire</li></ul>
+  <!-- PLACEHOLDER: paste the review widget embed code here (e.g. Google reviews plugin) -->
+  <div class="ph reviews-ph">Placeholder: Google reviews widget will be embedded here</div>
  </div>
 </section>
 
